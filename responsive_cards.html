@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="styles4.css">
+    <script src="file.js"></script>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+  </script>
+   
+  <title>Responsive Bootstrap Cards</title>
+  
+  
+</head>
+  <style>
+  	 .card-one {
+      background-color: #f8bbd0;
+	 
+    }
+    .card-one:hover {
+      background-color: #fce4ec;
+    }
+
+    .card-two {
+      background-color: #d1c4e9;
+    }
+    .card-two:hover {
+      background-color: #ede7f6;
+    }
+
+    .card-three {
+      background-color: #b2dfdb;
+    }
+    .card-three:hover {
+      background-color: #e0f2f1;
+    }
+ </style>
+</head>
+<body>
+
+
+    <!-- Butang open menu --> 
+		
+   <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+
+    <!-- Lapisan gelap di belakang menu -->
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span>♡ Menu</span>
+            <button class="close-btn" onclick="toggleMenu()">✕</button>
+        </div>
+		
+		 <!-- button i-->
+        <a href="my_first_page.html" class="nav-btn">🏠 Home</a>
+        <a href="profile.html" class="nav-btn">🎀 Profile</a>
+        <a href="responsive_cards.html" class="nav-btn"> 🃏 Cards</a>
+		 <a href="index.html" class="nav-btn"> 🎮Game</a>
+    </nav>
+
+  <header class="py-4 text-center">
+    <h1>My Top 3 Favourite Subjects</h1>
+    <p>Subject I enjoy learning at school.</p>
+	
+	
+	
+  </header>
+
+  <main class="container mb-5">
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 card-one">
+          <img src="buku sejarah.jpeg" class="card-img-top img-fluid" alt="A fluffy cat on first card">
+          <div class="card-body">
+		  
+            <h5 class="card-title">SEJARAH</h5>
+            <p class="card-text">I like this subject book because the historical background is interesting and easy to understand.</p>
+			
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 card-two">
+          <img src=" komputer.jpeg" class="card-img-top img-fluid" alt="A fluffy cat on second card">
+          <div class="card-body">
+		  
+            <h5 class="card-title">SAINS KOMPUTER</h5>
+            <p class="card-text">I enjoy Computer Science because it is practical, fun to explore, and helps build problem-solving skills.</p>
+			
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 card-three">
+          <img src="buku ekonomi.jpeg" class="card-img-top img-fluid" alt="A fluffy cat on third card">
+          <div class="card-body">
+		  
+            <h5 class="card-title">EKONOMI</h5>
+            <p class="card-text">I enjoy Economics because the concepts are practical and easy to relate to real life.</p>
+			
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

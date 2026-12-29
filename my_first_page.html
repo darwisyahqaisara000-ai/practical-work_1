@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page</title>
+  <link rel="stylesheet" href="styles3.css">
+  <script src="file.js"></script>
+  
+   
+</head>
+<body>
+
+
+    <!-- Butang open menu -->
+    <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+
+    <!-- Lapisan gelap di belakang menu -->
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span>♡ Menu</span>
+            <button class="close-btn" onclick="toggleMenu()">✕</button>
+        </div>
+		
+		 <!--fix button -->
+        <a href="my_first_page.html" class="nav-btn">🏠 Home</a>
+        <a href="profile.html" class="nav-btn">🎀 Profile</a>
+        <a href="responsive_cards.html" class="nav-btn"> 🃏 Cards</a>
+		 <a href="index.html" class="nav-btn"> 🎮Game</a>
+        
+    </nav>
+
+    
+    <div class="card">
+        <h1>♡ My First Web Page ♡</h1>
+
+        <div class="info-box">  <!-- box pertama -->
+		
+		   <h2> ✿ HOBBY ✿ </h2>
+            
+        <div class="edu-box">   <!-- box kedua yg kat bwh  -->
+		  
+		  <p>My favorite hobby is learning new things and exploring new ideas in my free time.</p>
+		  
+		 </div>
+		 
+		<hr>
+		
+		 <h2>✿ My Top Technologies ✿</h2>
+		
+         <div class="edu-box"> <!-- box kedua yg kat bwh  -->
+		 
+		   <ul>
+                 <li>HTML</li>
+                 <li>CSS</li>
+                 <li>JavaScript</li>
+           </ul>
+           
+	     </div>
+
+        <hr>  <!-- line  -->
+
+        <h2>✿ IMAGE AND LINK ✿</h2>
+
+        <div class="edu-box">   <!-- box ketiga -->
+           <p class="edu-title">✿ Cat Image</p> 
+	
+           
+               <a class="btn1">
+			    <img src="cat.jpeg.jpeg" alt="flufy cat" width="280" height="220" style="display: block; margin: auto;">
+               </a>
+
+            <p class="edu-title">✿ Link</p>
+            <ul>
+                <li> <a href="https://www.google.com/">Visit Google</a></li>
+            </ul>
+	</div>
+			
+		
+	
+</body>
+</html>
